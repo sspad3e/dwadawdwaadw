@@ -1,0 +1,5 @@
+flask
+requests
+flask-sock
+websocket-client
+gunicorn
